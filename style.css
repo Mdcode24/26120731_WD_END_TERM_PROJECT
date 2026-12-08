@@ -1,0 +1,266 @@
+:root {
+    --rose-gold: #B76E79;
+    --rose-gold-hover: #a25c67;
+    --chocolate: #6B4226;
+    --chocolate-dark: #4e2e1a;
+    --beige: #E4C3AD;
+    --cream: hsl(25, 100%, 95%);
+    --white: #FFFFFF;
+    --glass-bg: rgba(255, 240, 229, 0.75);
+    --glass-border: rgba(183, 110, 121, 0.25);
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--cream);
+    color: var(--chocolate);
+}
+
+.bg-cream {
+    background-color: var(--cream) !important;
+}
+
+.bg-white-custom {
+    background-color: var(--white) !important;
+}
+
+.bg-chocolate {
+    background-color: var(--chocolate) !important;
+}
+
+.bg-glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.text-rose-gold {
+    color: var(--rose-gold) !important;
+}
+
+.text-chocolate {
+    color: var(--chocolate) !important;
+}
+
+/* Announcement Bar */
+.announcement-bar {
+    background: linear-gradient(90deg, var(--rose-gold), var(--beige), var(--rose-gold));
+    color: var(--chocolate-dark);
+    font-size: 0.88rem;
+    letter-spacing: 0.5px;
+}
+
+.brand-logo {
+    background: var(--rose-gold);
+    color: var(--white);
+    font-weight: 900;
+    padding: 4px 10px;
+    border-radius: 8px;
+}
+
+/* Buttons */
+.btn-rose-gold {
+    background-color: var(--rose-gold);
+    color: var(--white);
+    font-weight: 700;
+    border: none;
+    transition: all 0.25s ease;
+}
+
+.btn-rose-gold:hover {
+    background-color: var(--rose-gold-hover);
+    color: var(--white);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(183, 110, 121, 0.35);
+}
+
+.btn-outline-chocolate {
+    border: 2px solid var(--chocolate);
+    color: var(--chocolate);
+    font-weight: 600;
+}
+
+.btn-outline-chocolate:hover {
+    background-color: var(--chocolate);
+    color: var(--cream);
+}
+
+/* Cards */
+.product-card {
+    background: var(--white);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--rose-gold);
+    box-shadow: 0 10px 25px rgba(107, 66, 38, 0.12);
+}
+
+.product-img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+}
+
+.badge-rose {
+    background-color: var(--rose-gold);
+    color: var(--white);
+}
+
+.hover-rose:hover {
+    color: var(--rose-gold) !important;
+}
+
+/* Leaflet Map Customization */
+.leaflet-container {
+    border-radius: 16px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+:root {
+    --rose-gold: #B76E79;
+    --rose-gold-hover: #9c5964;
+    --chocolate: #6B4226;
+    --chocolate-dark: #3e2413;
+    --beige: #E4C3AD;
+    --cream: #FFF0E5;
+    --white: #FFFFFF;
+    --gold-glow: #d4af37;
+    --parchment-bg: #FAF3EC;
+    --border-warm: rgba(107, 66, 38, 0.2);
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--parchment-bg);
+    color: var(--chocolate-dark);
+}
+
+h1, h2, h3, h4, .brand-font {
+    font-family: 'Playfair Display', serif;
+}
+
+.bg-parchment {
+    background-color: var(--parchment-bg);
+}
+
+.bg-chocolate-header {
+    background: linear-gradient(135deg, var(--chocolate-dark), var(--chocolate));
+}
+
+.card-magical {
+    background: #ffffff;
+    border: 2px solid var(--beige);
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(107, 66, 38, 0.08);
+    transition: all 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.card-magical:hover {
+    transform: translateY(-8px);
+    border-color: var(--rose-gold);
+    box-shadow: 0 16px 32px rgba(183, 110, 121, 0.2);
+}
+
+.btn-rose-gold {
+    background: linear-gradient(135deg, var(--rose-gold), var(--rose-gold-hover));
+    color: var(--white);
+    font-weight: 700;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 24px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 14px rgba(183, 110, 121, 0.3);
+}
+
+.btn-rose-gold:hover {
+    background: linear-gradient(135deg, var(--rose-gold-hover), #80434e);
+    color: var(--white);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(183, 110, 121, 0.45);
+}
+
+.btn-chocolate-outline {
+    border: 2px solid var(--chocolate);
+    color: var(--chocolate);
+    font-weight: 700;
+    border-radius: 30px;
+}
+
+.btn-chocolate-outline:hover {
+    background-color: var(--chocolate);
+    color: var(--cream);
+}
+
+.badge-category {
+    background-color: var(--beige);
+    color: var(--chocolate-dark);
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.badge-offer {
+    background-color: var(--rose-gold);
+    color: var(--white);
+    font-weight: 700;
+}
+
+.announcement-bar {
+    background: linear-gradient(90deg, #6B4226, #B76E79, #6B4226);
+    font-size: 0.9rem;
+}
+
+#printableTicket {
+    border: 3px stroke var(--chocolate);
+    background: #fffdfa;
+}

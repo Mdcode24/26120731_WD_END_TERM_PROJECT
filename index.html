@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowPro Wholesale Beauty & Salon Supplies</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,400&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="announcement-bar text-white py-2 text-center fw-bold">
+        <i class="bi bi-stars me-1"></i> EXCLUSIVE SALON B2B PORTAL: Direct Wholesale Rates Across India | Guaranteed Delivery Windows
+    </div>
+
+    <nav class="navbar navbar-expand-lg sticky-top bg-white border-bottom shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <span class="fs-3 fw-bold text-chocolate brand-font"><i class="bi bi-magic text-rose-gold me-1"></i>GlowPro</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto me-4 mb-2 mb-lg-0 fw-semibold">
+                    <li class="nav-item"><a class="nav-link text-chocolate" href="#catalog">Wholesale Marketplace</a></li>
+                    <li class="nav-item"><a class="nav-link text-chocolate" href="#wholesaler-dashboard">Wholesaler Orders</a></li>
+                </ul>
+                <div class="d-flex gap-2">
+                    <button class="btn btn-rose-gold" data-bs-toggle="modal" data-bs-target="#addProductModal">
+                        <i class="bi bi-plus-circle me-1"></i> Wholesaler: Add Item
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5 bg-chocolate-header text-white position-relative">
+        <div class="container py-4">
+            <div class="row align-items-center gy-4">
+                <div class="col-lg-8">
+                    <span class="badge bg-warning text-dark mb-3 px-3 py-2 rounded-pill fw-bold">Direct B2B Beauty Distribution</span>
+                    <h1 class="display-3 fw-bold text-light mb-3">Empowering Salons with Wholesale Craftsmanship</h1>
+                    <p class="lead text-light-50 fs-5 mb-4">Explore specialized categories, publish custom wholesaler offers, generate instant delivery tickets, and streamline orders across India.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="catalog" class="py-5">
+        <div class="container py-3">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold text-chocolate brand-font mb-2">Wholesale Marketplace</h2>
+                <p class="text-muted fs-5">Browse skincare, haircare, makeup, machinery, essentials, and special discount offers.</p>
+                
+                <!-- Category Tabs -->
+                <div class="d-flex flex-wrap justify-content-center gap-2 mt-4" id="categoryFilters">
+                    <button class="btn btn-rose-gold active" data-category="all">All Products</button>
+                    <button class="btn btn-chocolate-outline" data-category="skincare">Skincare</button>
+                    <button class="btn btn-chocolate-outline" data-category="haircare">Haircare</button>
+                    <button class="btn btn-chocolate-outline" data-category="makeup">Makeup Products</button>
+                    <button class="btn btn-chocolate-outline" data-category="equipment">Salon Equipment</button>
+                    <button class="btn btn-chocolate-outline" data-category="essentials">Essentials (Wax/Bridal)</button>
+                    <button class="btn btn-warning fw-bold text-dark" data-category="specials"><i class="bi bi-percent me-1"></i> Wholesaler Specials</button>
+                </div>
+            </div>
+
+            <div class="row g-4" id="productGrid">
+            </div>
+        </div>
+    </section>
+
+    <section id="wholesaler-dashboard" class="py-5 bg-white border-top">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                    <h2 class="fw-bold text-chocolate brand-font mb-1"><i class="bi bi-truck me-2 text-rose-gold"></i>Wholesaler Order Dispatch Dashboard</h2>
+                    <p class="text-muted mb-0">View incoming salon orders, verified delivery addresses, buyer contact details, and payment receipts.</p>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-hover align-middle border">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Ticket ID</th>
+                            <th>Salon Name & Contact</th>
+                            <th>Delivery Address</th>
+                            <th>Purchased Items & Qty</th>
+                            <th>Total Receipt</th>
+                            <th>Est. Delivery Time</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="wholesalerOrderTable">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="addProductModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header bg-chocolate-header text-white">
+                    <h5 class="modal-title brand-font"><i class="bi bi-box-seam me-2"></i>Publish Wholesale Product / Offer</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form id="wholesalerAddForm">
+                        <div class="mb-3">
+                            <label class="form-label fw-bold text-chocolate">Wholesaler Name</label>
+                            <input type="text" id="wholesalerNameInput" class="form-control" required placeholder="e.g. Royal Beauty Wholesalers">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold text-chocolate">Select Category</label>
+                            <select id="productCategoryInput" class="form-select" required>
+                                <option value="skincare">Skincare</option>
+                                <option value="haircare">Haircare</option>
+                                <option value="makeup">Makeup Products</option>
+                                <option value="equipment">Salon Equipment</option>
+                                <option value="essentials">Essentials (Eyebrow threads, Wax, Bridal)</option>
+                                <option value="specials">Wholesaler Special Discount Offer</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold text-chocolate">Product Title</label>
+                            <input type="text" id="productTitleInput" class="form-control" required placeholder="e.g. Premium Italian Hard Wax Cubes 1KG">
+                        </div>
+                        <div class="row g-2 mb-3">
+                            <div class="col-6">
+                                <label class="form-label fw-bold text-chocolate">Price (₹)</label>
+                                <input type="number" id="productPriceInput" class="form-control" required placeholder="1499">
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label fw-bold text-chocolate">Available Stock Qty</label>
+                                <input type="number" id="productStockInput" class="form-control" required placeholder="50">
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold text-chocolate">Offer / Discount Badge (Optional)</label>
+                            <input type="text" id="productDiscountInput" class="form-control" placeholder="e.g. 25% OFF Bulk Deal">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold text-chocolate">Image URL</label>
+                            <input type="url" id="productImageInput" class="form-control" required value="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80">
+                        </div>
+                        <button type="submit" class="btn btn-rose-gold w-100 fw-bold">Publish to Marketplace</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="checkoutModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header bg-chocolate-header text-white">
+                    <h5 class="modal-title brand-font"><i class="bi bi-cart-check me-2"></i>Salon Order & Delivery Ticket Setup</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form id="orderCheckoutForm">
+                        <input type="hidden" id="selectedProductId">
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-chocolate">Salon Name</label>
+                                <input type="text" id="salonNameInput" class="form-control" required placeholder="Glow & Shine Beauty Lounge">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-chocolate">Salon Owner Phone Number</label>
+                                <input type="tel" id="salonPhoneInput" class="form-control" required placeholder="+91 98765 43210">
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold text-chocolate">Full Salon Delivery Address</label>
+                            <textarea id="salonAddressInput" class="form-control" rows="2" required placeholder="Shop No. 12, Commercial Complex, Sector 18, Noida, Uttar Pradesh"></textarea>
+                        </div>
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-chocolate">Order Quantity</label>
+                                <input type="number" id="orderQtyInput" class="form-control" value="1" min="1" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-chocolate">Payment Mode</label>
+                                <select id="paymentModeInput" class="form-select">
+                                    <option value="UPI / Online Payment">Online UPI / NetBanking (Receipt Verified)</option>
+                                    <option value="Wholesale Pay on Delivery">Wholesale Pay on Delivery</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="p-3 bg-light rounded-3 mb-3 border">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span class="text-muted">Item:</span>
+                                <span id="checkoutItemTitle" class="fw-bold"></span>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                                <span class="text-muted">Calculated Total Bill:</span>
+                                <span id="checkoutTotalAmount" class="fw-bold text-rose-gold fs-5"></span>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-rose-gold w-100 fw-bold">Confirm Order & Generate Ticket</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="ticketModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-body p-4" id="printableTicket">
+                </div>
+                <div class="modal-footer bg-light border-0">
+                    <button type="button" class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-rose-gold rounded-pill" onclick="window.print()"><i class="bi bi-printer me-1"></i> Print Delivery Ticket</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
